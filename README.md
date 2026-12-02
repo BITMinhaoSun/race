@@ -35,14 +35,11 @@ RACE trains multimodal search agents to **identify targets in images and combine
 
 Suppose a photograph shows two actors and the question asks how many years separate their film debuts. **Referential Abstraction (RA)** makes the agent resolve who each person is from the photograph, using search when several candidates fit. **Compositional Evidence (CE)** makes the answer depend on both actors. The agent needs each debut year to calculate the gap.
 
-<details>
-<summary>See the task construction and training pipeline (paper Figure 2)</summary>
+### Task construction and training pipeline (Figure 2)
 
 [![Figure 2. RACE grounds search targets in images, constructs and checks questions, and collects teacher trajectories for fine-tuning.](https://bitminhaosun.github.io/race/assets/img/fig/fig2-pipeline@2x.webp)](https://bitminhaosun.github.io/race/assets/img/fig/fig2-pipeline@3x.webp)
 
 RACE checks the sources for each required fact and tests whether a search agent can identify a target or answer the question from the text alone. Questions that admit a shortcut are revised or discarded. Qwen3.7-Plus then solves the retained questions using the images and search tools. Trajectories with correct final answers provide the supervision for Qwen3.5-27B.
-
-</details>
 
 ## How much does each source of evidence matter?
 
