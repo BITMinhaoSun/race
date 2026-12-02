@@ -1,0 +1,65 @@
+<svg width="920" height="506" preserveAspectRatio="xMinYMin meet" viewBox="0 0 920 506" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" aria-labelledby="gain-title gain-description">
+<title id="gain-title">Accuracy change across 10 benchmarks</title>
+<desc id="gain-description">RACE-27B versus the Qwen3.5-27B base agent. MM-BrowseComp +2.2, MMSearch-Plus +2.6, BrowseComp-V³ +5.0, VisBrowse-Bench +3.0, BrowseComp-VL +6.3, VDR +3.0, MMSearch −0.6, SimpleVQA +1.0, LiveVQA +0.5, FVQA +1.1 percentage points. The reported mean rose from 53.5% to 56.0%.</desc>
+
+	<clipPath id="clip">
+		<rect x="0" y="0" width="920" height="506"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-506)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="920" height="506" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: #fffefa; fill-rule: evenodd;"/>
+			<text x="29" y="462" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 28px;fill: #12323a; stroke:none;" transform="translate(0,924) scale(1,-1)">Accuracy change across 10 benchmarks</text>
+			<text x="30" y="433" style="font-family: Arial, Helvetica, sans-serif; font-size: 17px;fill: #51666a; stroke:none;" transform="translate(0,866) scale(1,-1)">Mean accuracy rose from 53.5% to 56.0% (+2.5 pp), with gains on 9 of 10 benchmarks.</text>
+			<text x="30" y="396" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 17px;fill: #12323a; stroke:none;" transform="translate(0,792) scale(1,-1)">Multimodal search</text>
+			<text x="30" y="187" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 17px;fill: #12323a; stroke:none;" transform="translate(0,374) scale(1,-1)">Factual generalization</text>
+			<path d="M 30,212 L 884,212 Z" style="stroke: #e0e7e4; stroke-linecap: butt; stroke-width: 1;"/>
+			<path d="M 233,387 L 233,221 Z" style="stroke: #e0e7e4; stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 233,178 L 233,61 Z" style="stroke: #e0e7e4; stroke-linecap: butt; stroke-width: 0.9;"/>
+			<text x="224.7125" y="40" style="font-family: Arial, Helvetica, sans-serif; font-size: 15px;fill: #51666a; stroke:none;" transform="translate(0,80) scale(1,-1)">−1</text>
+			<path d="M 315,387 L 315,221 Z" style="stroke: #51666a; stroke-linecap: butt; stroke-width: 1.5;"/>
+			<path d="M 315,178 L 315,61 Z" style="stroke: #51666a; stroke-linecap: butt; stroke-width: 1.5;"/>
+			<text x="310.83" y="40" style="font-family: Arial, Helvetica, sans-serif; font-size: 15px;fill: #51666a; stroke:none;" transform="translate(0,80) scale(1,-1)">0</text>
+			<path d="M 479,387 L 479,221 Z" style="stroke: #e0e7e4; stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 479,178 L 479,61 Z" style="stroke: #e0e7e4; stroke-linecap: butt; stroke-width: 0.9;"/>
+			<text x="474.83" y="40" style="font-family: Arial, Helvetica, sans-serif; font-size: 15px;fill: #51666a; stroke:none;" transform="translate(0,80) scale(1,-1)">2</text>
+			<path d="M 643,387 L 643,221 Z" style="stroke: #e0e7e4; stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 643,178 L 643,61 Z" style="stroke: #e0e7e4; stroke-linecap: butt; stroke-width: 0.9;"/>
+			<text x="638.83" y="40" style="font-family: Arial, Helvetica, sans-serif; font-size: 15px;fill: #51666a; stroke:none;" transform="translate(0,80) scale(1,-1)">4</text>
+			<path d="M 807,387 L 807,221 Z" style="stroke: #e0e7e4; stroke-linecap: butt; stroke-width: 0.9;"/>
+			<path d="M 807,178 L 807,61 Z" style="stroke: #e0e7e4; stroke-linecap: butt; stroke-width: 0.9;"/>
+			<text x="802.83" y="40" style="font-family: Arial, Helvetica, sans-serif; font-size: 15px;fill: #51666a; stroke:none;" transform="translate(0,80) scale(1,-1)">6</text>
+			<text x="30" y="365.5" style="font-family: Arial, Helvetica, sans-serif; font-size: 17px;fill: #12323a; stroke:none;" transform="translate(0,731) scale(1,-1)">MM-BrowseComp</text>
+			<rect x="315" y="364" width="180.39999999999998" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: #007e76; fill-rule: evenodd;"/>
+			<text x="503.4" y="365.5" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 17px;fill: #007e76; stroke:none;" transform="translate(0,731) scale(1,-1)">+2.2</text>
+			<text x="30" y="337.5" style="font-family: Arial, Helvetica, sans-serif; font-size: 17px;fill: #12323a; stroke:none;" transform="translate(0,675) scale(1,-1)">MMSearch-Plus</text>
+			<rect x="315" y="336" width="213.20000000000005" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: #007e76; fill-rule: evenodd;"/>
+			<text x="536.2" y="337.5" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 17px;fill: #007e76; stroke:none;" transform="translate(0,675) scale(1,-1)">+2.6</text>
+			<text x="30" y="309.5" style="font-family: Arial, Helvetica, sans-serif; font-size: 17px;fill: #12323a; stroke:none;" transform="translate(0,619) scale(1,-1)">BrowseComp-V³</text>
+			<rect x="315" y="308" width="410.0" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: #007e76; fill-rule: evenodd;"/>
+			<text x="733.0" y="309.5" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 17px;fill: #007e76; stroke:none;" transform="translate(0,619) scale(1,-1)">+5.0</text>
+			<text x="30" y="281.5" style="font-family: Arial, Helvetica, sans-serif; font-size: 17px;fill: #12323a; stroke:none;" transform="translate(0,563) scale(1,-1)">VisBrowse-Bench</text>
+			<rect x="315" y="280" width="246.0" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: #007e76; fill-rule: evenodd;"/>
+			<text x="569.0" y="281.5" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 17px;fill: #007e76; stroke:none;" transform="translate(0,563) scale(1,-1)">+3.0</text>
+			<text x="30" y="253.5" style="font-family: Arial, Helvetica, sans-serif; font-size: 17px;fill: #12323a; stroke:none;" transform="translate(0,507) scale(1,-1)">BrowseComp-VL</text>
+			<rect x="315" y="252" width="516.6" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: #007e76; fill-rule: evenodd;"/>
+			<text x="839.6" y="253.5" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 17px;fill: #007e76; stroke:none;" transform="translate(0,507) scale(1,-1)">+6.3</text>
+			<text x="30" y="225.5" style="font-family: Arial, Helvetica, sans-serif; font-size: 17px;fill: #12323a; stroke:none;" transform="translate(0,451) scale(1,-1)">VDR</text>
+			<rect x="315" y="224" width="246.0" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: #007e76; fill-rule: evenodd;"/>
+			<text x="569.0" y="225.5" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 17px;fill: #007e76; stroke:none;" transform="translate(0,451) scale(1,-1)">+3.0</text>
+			<text x="30" y="156.5" style="font-family: Arial, Helvetica, sans-serif; font-size: 17px;fill: #12323a; stroke:none;" transform="translate(0,313) scale(1,-1)">MMSearch</text>
+			<rect x="265.8" y="155" width="49.19999999999999" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: #c4533e; fill-rule: evenodd;"/>
+			<text x="224.83700000000002" y="156.5" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 17px;fill: #c4533e; stroke:none;" transform="translate(0,313) scale(1,-1)">−0.6</text>
+			<text x="30" y="128.5" style="font-family: Arial, Helvetica, sans-serif; font-size: 17px;fill: #12323a; stroke:none;" transform="translate(0,257) scale(1,-1)">SimpleVQA</text>
+			<rect x="315" y="127" width="82.0" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: #007e76; fill-rule: evenodd;"/>
+			<text x="405.0" y="128.5" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 17px;fill: #007e76; stroke:none;" transform="translate(0,257) scale(1,-1)">+1.0</text>
+			<text x="30" y="100.5" style="font-family: Arial, Helvetica, sans-serif; font-size: 17px;fill: #12323a; stroke:none;" transform="translate(0,201) scale(1,-1)">LiveVQA</text>
+			<rect x="315" y="99" width="41.0" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: #007e76; fill-rule: evenodd;"/>
+			<text x="364.0" y="100.5" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 17px;fill: #007e76; stroke:none;" transform="translate(0,201) scale(1,-1)">+0.5</text>
+			<text x="30" y="72.5" style="font-family: Arial, Helvetica, sans-serif; font-size: 17px;fill: #12323a; stroke:none;" transform="translate(0,145) scale(1,-1)">FVQA</text>
+			<rect x="315" y="71" width="90.19999999999999" height="14" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: #007e76; fill-rule: evenodd;"/>
+			<text x="413.2" y="72.5" style="font-family: Arial, Helvetica, sans-serif; font-weight: bold; font-size: 17px;fill: #007e76; stroke:none;" transform="translate(0,145) scale(1,-1)">+1.1</text>
+			<path d="M 233,61 L 856.2,61 Z" style="stroke: #e0e7e4; stroke-linecap: butt; stroke-width: 1;"/>
+			<text x="379.94500000000005" y="13" style="font-family: Arial, Helvetica, sans-serif; font-size: 15px;fill: #51666a; stroke:none;" transform="translate(0,26) scale(1,-1)">RACE-27B minus base agent (percentage points)</text>
+		</g>
+	</g>
+</svg>
